@@ -1,6 +1,6 @@
 cask "takes" do
-  version "0.10.0"
-  sha256 "63598b5bec8dbb22997448b2f61ad10e5960ad5cf138195d92a61796f0ba56b8"
+  version "0.11.0"
+  sha256 "f5444c0b97fbb465e126a024166c3155fd78be7eadaf8f2fc4c935522ae98082"
 
   url "https://github.com/bar-amir/takes/releases/download/v#{version}/Takes-#{version}.dmg"
   name "Takes"
